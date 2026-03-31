@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastel Glow | Skincare & Makeup</title>
+    <style>
+        /* Estilos Generales */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff9fb; /* Rosa muy pálido */
+            color: #555;
+        }
+
+        header {
+            background-color: #fce4ec; /* Rosa Pastel */
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 2px solid #f8bbd0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #ad1457;
+            letter-spacing: 2px;
+        }
+
+        /* Navegación */
+        nav {
+            display: flex;
+            justify-content: center;
+            background: white;
+            padding: 10px;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #888;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #f06292;
+        }
+
+        /* Banner Principal */
+        .hero {
+            height: 300px;
+            background-color: #e1f5fe; /* Azul Pastel */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            flex-direction: column;
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+            color: #0277bd;
+        }
+
+        /* Sección de Productos */
+        .container {
+            padding: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            background-color: #f3e5f5; /* Lavanda Pastel */
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #6a1b9a;
+        }
+
+        .btn {
+            background-color: #f8bbd0;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #f06292;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+            background: #fdf2f8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>PASTEL GLOW</h1>
+        <p>Tu rutina, más dulce que nunca</p>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Skincare</a>
+        <a href="#">Maquillaje</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Piel radiante en tonos pastel</h2>
+        <p>Descubre nuestra nueva colección de temporada.</p>
+        <button class="btn" style="background-color: #0277bd;">Ver Colección</button>
+    </section>
+
+    <div class="container">
+        <div class="card">
+            <div style="height:150px; background:#e8f5e9; border-radius:10px; margin-bottom:10px;"></div> <h3>Sérum Hidratante</h3>
+            <p>Efecto calmante con extracto de menta suave.</p>
+            <button class="btn">Comprar</button>
+        </div>
+
+        <div class="card">
+            <div style="height:150px; background:#fff3e0; border-radius:10px; margin-bottom:10px;"></div> <h3>Paleta Dreamy</h3>
+            <p>Sombras en tonos pastel para un look de ensueño.</p>
+            <button class="btn">Comprar</button>
+        </div>
+
+        <div class="card">
+            <div style="height:150px; background:#f3e5f5; border-radius:10px; margin-bottom:10px;"></div> <h3>Glow Mist</h3>
+            <p>Refrescante facial con aroma a lavanda.</p>
+            <button class="btn">Comprar</button>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Pastel Glow Beauty. Diseñado con amor.
+    </footer>
+
+</body>
+</html>
